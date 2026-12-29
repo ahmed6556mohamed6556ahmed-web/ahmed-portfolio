@@ -764,3 +764,9 @@ html.no-anim .reveal{opacity:1;transform:none}
   .pm-media img{max-height:230px;min-height:0}
   .pm-body{padding:20px}
 }
+
+/* ---------- testimonial card (single quote, no rating) ---------- */
+.t-quote{
+  display:block;font-size:52px;line-height:.8;font-weight:900;color:var(--accent);opacity:.55;
+  margin-block-end:2px;font-family:Georgia,serif;
+}
