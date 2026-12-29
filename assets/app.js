@@ -101,7 +101,7 @@
       meta.innerHTML =
         '<li>' + pin + esc(p.location || '') + '</li>' +
         '<li>' + check + 'مواقع كاملة بلوحة تحكم</li>' +
-        '<li>' + check + 'شغل مضمون بعد التسليم</li>';
+        '<li>' + check + 'تسليم في ٤٨ ساعة</li>';
     }
 
     /* marquee */
@@ -245,6 +245,19 @@
         tw.innerHTML = '<div class="t-empty reveal"><h3>لسه بجمع أول آراء</h3>' +
           '<p>أول ما أخلّص مشروع مع عميل، رأيه بيتكتب هنا بصورته الحقيقية — مش كلام من عندي.</p>' +
           '<a class="btn btn-primary" href="' + waLink('أهلاً أحمد، حابب أشاركك رأيي في الشغل') + '" target="_blank" rel="noopener">ابعتلي رأيك</a></div>';
+      }
+    }
+
+    /* results strip */
+    var rs = $('#resultsStrip');
+    if (rs) {
+      var ritems = CONTENT.results || [];
+      if (!ritems.length) { rs.style.display = 'none'; }
+      else {
+        rs.innerHTML = ritems.map(function (r) {
+          return '<li><strong>' + esc(r.value) + '</strong><span>' + esc(r.label) + '</span>' +
+            (r.note ? '<small>' + esc(r.note) + '</small>' : '') + '</li>';
+        }).join('');
       }
     }
 
