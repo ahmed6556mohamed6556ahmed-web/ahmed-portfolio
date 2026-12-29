@@ -234,7 +234,7 @@
       if (ts.length) {
         tw.innerHTML = ts.map(function (t) {
           return '<article class="t-card reveal">' +
-            '<div class="t-stars">' + '★'.repeat(Math.max(1, Math.min(5, t.stars || 5))) + '</div>' +
+            (t.stars ? '<div class="t-stars">' + '★'.repeat(Math.max(1, Math.min(5, t.stars))) + '</div>' : '<span class="t-quote" aria-hidden="true">”</span>') +
             '<p class="t-text">' + esc(t.text) + '</p>' +
             '<div class="t-who"><span class="t-avatar">' + esc((t.name || '؟').trim().charAt(0)) + '</span>' +
             '<div><strong>' + esc(t.name) + '</strong><small>' + esc(t.role || '') + '</small></div></div>' +
