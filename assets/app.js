@@ -231,6 +231,7 @@
     var tw = $('#testimonialsWrap');
     if (tw) {
       var ts = CONTENT.testimonials || [];
+      tw.classList.toggle('is-single', ts.length === 1);
       if (ts.length) {
         tw.innerHTML = ts.map(function (t) {
           return '<article class="t-card reveal">' +
