@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ahmed6556mohamed6556ahmed-web.github.io/ahmed-portfolio/sitemap.xml
