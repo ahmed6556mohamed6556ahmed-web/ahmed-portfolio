@@ -781,3 +781,23 @@ html.no-anim .reveal{opacity:1;transform:none}
   .testimonials-wrap.is-single .t-card{padding:22px}
   .testimonials-wrap.is-single .t-text{font-size:16px}
 }
+
+/* ---------- results strip (under testimonials) ---------- */
+.results-strip{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;
+  max-width:860px;margin:18px auto 0;
+}
+.results-strip li{
+  padding:18px 20px;border-radius:var(--radius-sm);text-align:center;
+  background:var(--panel);border:1px solid var(--line);
+}
+.results-strip strong{display:block;font-size:24px;font-weight:900;line-height:1.2;color:var(--accent)}
+.results-strip span{display:block;margin-block-start:4px;font-size:13.5px;font-weight:700}
+.results-strip small{display:block;margin-block-start:2px;font-size:11.5px;color:var(--txt-mute);font-weight:600}
+@media (max-width:640px){
+  .results-strip{grid-template-columns:1fr;gap:10px}
+  .results-strip li{display:flex;align-items:center;gap:10px;text-align:start;padding:14px 16px}
+  .results-strip strong{font-size:19px}
+  .results-strip span{margin:0}
+  .results-strip small{margin:0;margin-inline-start:auto}
+}
