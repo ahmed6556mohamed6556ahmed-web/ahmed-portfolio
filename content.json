@@ -246,7 +246,14 @@
       "category": "عقارات"
     }
   ],
-  "testimonials": [],
+  "testimonials": [
+    {
+      "name": "محمد السيد",
+      "role": "",
+      "stars": 0,
+      "text": "تعامل محترم ومحترف من أول يوم، والشغل طلع أحسن من اللي كنت متوقعه"
+    }
+  ],
   "settings": {
     "accent": "gold",
     "theme": "dark",
